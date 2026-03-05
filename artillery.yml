@@ -1,0 +1,13 @@
+config:
+  target: "http://localhost:3000"
+  phases:
+    - duration: 10
+      arrivalRate: 10
+
+scenarios:
+  - name: "Concurrent Seat Booking"
+    flow:
+      - post:
+          url: "/api/book"
+          json:
+            seatNumber: 1
